@@ -1,0 +1,7 @@
+{
+  "name": "Molinet",
+  "description": "Una aplicación integral de gestión de granjas para que los veterinarios registren información detallada sobre cerdas, partos, salud y alimentación. Cuenta con un asistente de IA impulsado por Gemini para proporcionar diagnósticos, recomendaciones y predicciones basadas en los datos recopilados.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
